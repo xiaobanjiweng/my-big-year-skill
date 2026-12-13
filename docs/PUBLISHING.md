@@ -24,8 +24,8 @@ grep -rn "my-big-year-skill" --include="*.md" --include="*.yml" .
 | 仓库名 `my-big-year-skill` | GitHub URL、克隆地址 | ✅ 随意，改完记得同步上面的 grep 结果 |
 | 本地目录名 | `~/.workbuddy/skills/` 下叫什么 | ✅ 随意，只要里面有 `SKILL.md` |
 
-`SECURITY.md` 里的 `security@example.com` 也要换成真实邮箱；不想收邮件就删掉那一行，
-只留 GitHub Security Advisory。
+`SECURITY.md` 默认只给 GitHub Security Advisory 渠道，没有写邮箱——公开仓库里放一个
+没人看的邮箱比不放更糟。想让别人用邮件联系你，就自己加一条；不加也能用。
 
 ### 2. 仓库描述与话题
 
