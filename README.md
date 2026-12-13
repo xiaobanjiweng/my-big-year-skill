@@ -89,7 +89,7 @@ python3 scripts/render.py /tmp/s.json --year 2025 -o /tmp/demo.html
 open /tmp/demo.html          # Windows: start /tmp/demo.html
 ```
 
-只需要 Python 3.9+，**零依赖**，不用 `pip install`。整个仓库约 2.2 MB，大头是名录与底图。
+只需要 Python 3.9+，**零依赖**，不用 `pip install`。整个仓库约 3 MB，大头是名录、底图与截图。
 
 ### 用发行包
 
