@@ -24,6 +24,15 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
         python: ["3.9", "3.12", "3.13"]
+        exclude:
+          # ubuntu-latest 已经是 26.04，官方不再提供 3.9 的构建，
+          # setup-python 会直接报 "The version '3.9' was not found for Ubuntu 26.04"。
+          # 3.9 仍要测 Linux，只是钉在最后一个还带 3.9 的 LTS 上。
+          - os: ubuntu-latest
+            python: "3.9"
+        include:
+          - os: ubuntu-24.04
+            python: "3.9"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
