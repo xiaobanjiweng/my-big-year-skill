@@ -1,0 +1,99 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+# 同一分支的新提交取消上一次运行，省额度也省等待
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: 测试 · ${{ matrix.os }} · py${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.9", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      # 零运行时依赖：不需要 pip install
+      - name: 跑测试
+        run: python -m unittest discover -s tests -v
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"
+
+  verify:
+    name: 底图与文档校验
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 底图验收（8 个检查点 / 十段线 / 体积预算）
+        run: python tools/verify_maps.py
+      - name: 仓库一致性（版本号 / 关键文件 / 无本机路径）
+        run: python tools/verify_release.py
+      - name: 文档相对链接
+        run: python tools/check_links.py
+      - name: 语法检查
+        run: python -m compileall -q scripts tools tests
+
+  package:
+    name: 打发行包
+    needs: [test, verify]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 构建
+        run: python tools/make_release.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: my-big-year-skill
+          path: dist/*.zip
+          if-no-files-found: error
+          retention-days: 14
+
+  render-smoke:
+    name: 三份示例端到端
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 解析 + 渲染（含默认文件名）
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/birdreport.py examples/demo_record_center_report.csv --year 2025 --out /tmp/rc.json
+          python scripts/render.py /tmp/rc.json --year 2025 -o /tmp/rc.html
+          python scripts/birdreport.py examples/demo_record_center_list.csv --year 2026 --out /tmp/list.json
+          python scripts/render.py /tmp/list.json -o /tmp/list.html
+          python scripts/birdreport.py examples/demo_ebird.csv --year 2026 --out /tmp/ebird.json
+          python scripts/render.py /tmp/ebird.json --year 2026 -o /tmp/ebird.html
+          ls -l /tmp/*.html
+        env:
+          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "1"

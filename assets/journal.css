@@ -1,0 +1,540 @@
+/* 观鸟年报 · 清新手绘风
+   要点：奶油纸底、白卡片、不规则圆角模拟手绘框、荧光笔划重点、淡色水彩斑。
+   禁止：胶带、印章、装订孔、深色纸纹、霓虹渐变、鸟类具象图形。 */
+
+:root{
+  --bg:#faf7f0;
+  --card:#fffefb;
+  --ink:#33322e;
+  --ink2:#6b675f;
+  --ink3:#a8a294;
+  --green:#6f9a67;
+  --green-l:#e5f0e0;
+  --blue:#7aa6bd;
+  --blue-l:#e2eef5;
+  --orange:#d99562;
+  --orange-l:#fae8d8;
+  --yellow:#f0dfa6;
+  --line:#ece6d9;
+  --serif:"Kaiti SC","STKaiti","KaiTi","Songti SC","Noto Serif CJK SC",serif;
+  --sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"DIN Alternate","SF Mono",Georgia,serif;
+}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{
+  background:
+    radial-gradient(circle at 12% 8%, #f3f7ee 0%, transparent 38%),
+    radial-gradient(circle at 88% 92%, #fdf3e8 0%, transparent 40%),
+    var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.75;
+  padding:26px 14px 60px;
+  display:flex;flex-direction:column;align-items:center;gap:20px;
+}
+
+/* 一张卡片 = 一屏 */
+.sheet{
+  position:relative;
+  width:100%;max-width:430px;min-width:0;
+  aspect-ratio:3/4;
+  min-height:520px;
+  background:var(--card);
+  border:1.5px solid var(--line);
+  border-radius:18px 7px 20px 9px;
+  box-shadow:0 1px 2px rgba(120,105,80,.05), 0 10px 26px -16px rgba(120,105,80,.35);
+  padding:32px 28px 28px;
+  overflow:hidden;
+  display:flex;flex-direction:column;
+}
+/* 轻微倾斜，制造手工摆放感 */
+.sheet:nth-of-type(odd){transform:rotate(-.22deg)}
+.sheet:nth-of-type(even){transform:rotate(.18deg)}
+/* 角落的小圆点装饰 */
+.sheet::before{
+  content:"";position:absolute;top:16px;right:18px;
+  width:7px;height:7px;border-radius:50%;
+  background:var(--green);opacity:.35;
+}
+.sheet::after{
+  content:"";position:absolute;bottom:14px;left:20px;
+  width:5px;height:5px;border-radius:50%;
+  background:var(--orange);opacity:.4;
+}
+
+/* ---------- 文字 ---------- */
+.kicker{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--ink3);
+}
+h2{
+  font-family:var(--serif);font-weight:600;font-size:23px;
+  margin:2px 0 4px;display:inline-block;position:relative;
+  letter-spacing:.01em;
+}
+/* 荧光笔划重点 */
+h2::after{
+  content:"";position:absolute;left:-3px;right:-7px;bottom:1px;height:8px;
+  background:var(--yellow);opacity:.5;
+  border-radius:7px 3px 9px 4px;z-index:-1;
+  transform:rotate(-.7deg);
+}
+.sub{font-size:12.5px;color:var(--ink2);margin:0}
+.hand{font-family:var(--serif);color:var(--ink2);font-size:13.5px;line-height:1.9}
+.hand em{
+  font-style:normal;font-size:15px;color:#a8542f;background:var(--orange-l);
+  padding:1px 6px;border-radius:5px;margin:0 1px;
+}
+.small{font-size:11.5px;color:var(--ink3);line-height:1.7}
+
+/* 手绘分隔线：点线 + 两端小圆 */
+.rule{
+  height:1px;margin:16px 0;position:relative;
+  background-image:radial-gradient(circle, var(--ink3) 1px, transparent 1px);
+  background-size:7px 1px;background-repeat:repeat-x;
+  background-position:center;opacity:.42;
+}
+.rule-solid{height:1px;background:var(--line);margin:14px 0}
+
+/* ---------- 封面 ---------- */
+.cover{justify-content:space-between}
+.cover .eyebrow{
+  position:absolute;top:16px;right:-4px;z-index:3;
+  /* 用粗黑体，不用手写体：手写体远看糊，标签要能一眼读出来 */
+  font-family:"Arial Black","Helvetica Neue","PingFang SC",Helvetica,Arial,sans-serif;
+  font-size:15px;font-style:normal;font-weight:900;letter-spacing:.02em;text-transform:uppercase;
+  color:#fffefb;background:#8b9179;
+  padding:8px 15px 9px 17px;border-radius:8px 0 0 8px;line-height:1.05;
+  transform:rotate(2.2deg);
+  box-shadow:0 8px 18px -10px rgba(120,96,88,.9);
+}
+.cover > div:first-child{padding-top:20px}
+.cover .year{
+  font-family:var(--mono);font-size:80px;line-height:.88;letter-spacing:-.03em;
+  color:var(--ink);margin:14px 0 2px;font-weight:400;
+}
+.cover h1{
+  font-family:var(--serif);font-size:34px;line-height:1.3;margin:0;
+  font-weight:600;letter-spacing:.01em;
+}
+.cover .mid{margin:auto 0;display:flex;flex-direction:column;gap:16px}
+.cover .tagline{
+  font-family:var(--serif);font-size:14.5px;color:var(--ink2);
+  line-height:2;padding-left:14px;
+  border-left:2.5px solid var(--green-l);
+}
+.cover .mini{display:flex;align-items:flex-end;gap:4px;height:32px;padding-left:14px}
+.cover .mini i{
+  flex:1;display:block;background:var(--green);opacity:.35;
+  border-radius:2px 2px 1px 1px;
+}
+.cover .mini i.peak{background:var(--orange);opacity:.85}
+.cover .foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cover .foot .counts{font-size:11.5px;color:var(--ink3);letter-spacing:.04em}
+.cover .dot{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--green-l);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--serif);font-size:13px;color:var(--green);
+}
+
+/* ---------- 数字总览 ---------- */
+.figures{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;margin:auto 0}
+.fig{
+  border-top:1.5px solid var(--line);padding-top:9px;
+}
+.fig .n{
+  font-family:var(--mono);font-size:36px;line-height:1;letter-spacing:-.02em;
+  color:var(--ink);
+}
+.fig .n small{font-size:13px;font-family:var(--sans);color:var(--ink2);margin-left:3px}
+.fig .l{font-size:11px;color:var(--ink3);letter-spacing:.05em;margin-bottom:5px}
+.fig:nth-child(1) .n{color:var(--green)}
+.fig:nth-child(2) .n{color:var(--blue)}
+.fig:nth-child(3) .n{color:var(--orange)}
+.fig:nth-child(4) .n{color:var(--ink)}
+
+/* ---------- 月度柱状 ---------- */
+.chart{display:flex;align-items:flex-end;gap:6px;height:202px;margin:34px 0 0}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+.bar i{
+  display:block;width:100%;border-radius:4px 4px 2px 2px;
+  background:var(--green);opacity:.55;
+}
+.bar.peak i{background:var(--orange);opacity:.9}
+.bar b{font-family:var(--mono);font-size:9.5px;color:var(--ink2);position:absolute;bottom:100%;margin-bottom:4px;font-weight:400}
+.bar span{font-size:9px;color:var(--ink3);margin-top:6px;font-family:var(--mono)}
+.bar.zero i{background:var(--line);opacity:.9}
+
+/* ---------- 榜单 ---------- */
+.rank{list-style:none;padding:0;margin:14px 0 0;counter-reset:r}
+.rank.from2{counter-reset:r 1}
+.rank li{
+  counter-increment:r;display:flex;align-items:baseline;gap:11px;
+  padding:8px 0;border-bottom:1px dotted var(--line);
+}
+.rank li::before{
+  content:counter(r);font-family:var(--mono);font-size:10.5px;
+  color:var(--green);width:18px;flex:0 0 auto;
+  background:var(--green-l);border-radius:50%;text-align:center;
+  line-height:18px;height:18px;
+}
+.rank .nm{flex:1;font-family:var(--serif);font-size:15px}
+.rank .nm i{font-style:normal;font-size:10.5px;color:var(--ink3);margin-left:6px;font-family:var(--sans)}
+.rank .v{font-family:var(--mono);font-size:12.5px;color:var(--ink2)}
+
+/* ---------- 首鸟 ---------- */
+.hero{
+  margin:auto 0;background:var(--green-l);
+  border-radius:16px 6px 18px 7px;
+  padding:18px 18px 16px;transform:rotate(-.5deg);
+}
+.hero .date{font-family:var(--mono);font-size:11.5px;color:var(--green);letter-spacing:.1em}
+.hero .bird{font-family:var(--serif);font-size:30px;line-height:1.25;margin:7px 0 3px;font-weight:600}
+.hero .en{font-family:var(--mono);font-size:11px;color:var(--ink2);letter-spacing:.04em}
+
+/* ---------- 双语鸟名列表 ---------- */
+.hl{display:flex;flex-direction:column;margin-top:6px}
+.hl .item{
+  display:flex;gap:12px;align-items:center;
+  padding:9px 0;border-bottom:1px dotted var(--line);
+}
+.hl .item:last-child{border-bottom:0}
+.hl .when{
+  font-family:var(--mono);font-size:10px;color:var(--ink3);
+  width:32px;flex:0 0 auto;
+}
+.hl .who{flex:1;min-width:0}
+.hl .who b{
+  font-family:var(--serif);font-size:16px;font-weight:600;
+  display:block;line-height:1.35;color:var(--ink);
+}
+.hl .who b .pin{
+  display:inline-block;font-family:var(--sans);font-size:9px;
+  color:var(--orange);background:var(--orange-l);
+  padding:0 5px;border-radius:5px;margin-left:5px;
+  vertical-align:middle;letter-spacing:.02em;
+}
+.hl .who span.en{
+  font-family:var(--mono);font-size:10px;color:var(--ink3);
+  letter-spacing:.02em;display:block;margin-top:2px;
+}
+.hl .who span.meta{font-size:10.5px;color:var(--ink3);display:block;margin-top:3px}
+.hl .ph{
+  width:50px;height:50px;flex:0 0 auto;border-radius:9px;object-fit:cover;
+  border:2.5px solid #fff;box-shadow:0 2px 8px -3px rgba(120,105,80,.5);
+  transform:rotate(-2deg);
+}
+.hl .item:nth-child(even) .ph{transform:rotate(1.6deg)}
+
+/* ---------- 亚种网格 ---------- */
+.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px 13px;margin:14px 0 0}
+.subitem{min-width:0;padding-left:9px;border-left:2px solid var(--blue-l)}
+.subitem b{
+  display:block;font-family:var(--serif);font-size:13px;font-weight:600;
+  line-height:1.4;word-break:break-word;
+}
+.subitem .en{
+  display:block;font-family:var(--mono);font-size:9px;color:var(--ink3);
+  line-height:1.35;word-break:break-word;margin-top:1px;
+}
+.subitem span.d{font-family:var(--mono);font-size:9px;color:var(--ink3);margin-top:2px;display:block}
+.subgrid.sub3{grid-template-columns:repeat(3,1fr);gap:9px 9px}
+.sub3 .subitem{padding-left:5px;border-left-width:1.5px}
+.sub3 .subitem b{display:inline;font-size:10.5px;line-height:1.35;overflow-wrap:anywhere;word-break:break-word}
+.sub3 .subitem span.d{display:inline;font-size:8px;margin-left:3px;white-space:nowrap}
+.sub3 .subitem .miss{display:none}
+
+/* ---------- 一次性鸟种 ---------- */
+.once{display:flex;flex-wrap:wrap;gap:7px 9px;margin-top:14px}
+.tagx{
+  font-family:var(--serif);font-size:12.5px;
+  padding:4px 10px;background:var(--blue-l);
+  border-radius:9px 3px 10px 4px;color:var(--ink2);
+}
+.tagx:nth-child(3n){background:var(--green-l)}
+.tagx:nth-child(4n){background:var(--orange-l)}
+.more{font-size:11px;color:var(--ink3);margin-top:12px}
+
+/* ---------- 关键词 ---------- */
+.keys{display:flex;flex-wrap:wrap;gap:9px 6px;margin:auto 0;align-content:center;justify-content:center;padding:0 2px}
+.key{
+  font-family:var(--serif);padding:.42em .8em;
+  background:var(--card);border:1.5px solid var(--line);
+  border-radius:12px 4px 13px 5px;
+}
+.key:nth-child(odd){transform:rotate(-.9deg)}
+.key:nth-child(even){transform:rotate(.7deg);background:var(--green-l);border-color:transparent}
+.key:nth-child(3n){background:var(--orange-l);border-color:transparent}
+
+/* ---------- 尾页 ---------- */
+.colophon{margin-top:auto;font-size:11px;color:var(--ink3);line-height:1.85}
+.colophon dt{font-size:10.5px;color:var(--ink2);letter-spacing:.08em;margin-top:9px}
+.colophon dd{margin:1px 0 0}
+
+.empty{margin:auto 0;text-align:center;color:var(--ink3);font-family:var(--serif);font-size:14px;line-height:2}
+
+/* ---------- 打印 / 截图 ---------- */
+@media print{
+  body{background:#fff;padding:0;gap:0}
+  .sheet{box-shadow:none;border:1px solid #e5e5e5;page-break-after:always;max-width:none;width:100%;transform:none}
+}
+
+/* ---------- 新增模块：首末对照 / 大数字 / 四至 / 署名 ---------- */
+.fl{margin:auto 0;display:flex;flex-direction:column;gap:13px}
+.pc{
+  background:var(--green-l);border-radius:15px 5px 17px 6px;
+  padding:15px 17px;transform:rotate(-.45deg);
+}
+.pc:last-child{background:var(--orange-l);transform:rotate(.45deg)}
+.pc .tag{font-size:9.5px;color:var(--ink3);letter-spacing:.16em}
+.pc .date{font-family:var(--mono);font-size:11px;color:var(--ink2);margin-top:3px}
+.pc .bird{font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.28;margin:2px 0}
+.pc .en{font-family:var(--mono);font-size:10px;color:var(--ink2);letter-spacing:.03em}
+.pc .loc{font-size:10.5px;color:var(--ink3);margin-top:4px}
+
+.hero .big{
+  font-family:var(--mono);font-size:52px;line-height:1;letter-spacing:-.02em;
+  color:var(--ink);margin-bottom:6px;
+}
+.hero .big small{font-size:15px;font-family:var(--sans);color:var(--ink2);margin-left:4px}
+
+.dirs{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;margin-top:16px}
+.da{border-top:1.5px solid var(--line);padding-top:6px;min-width:0}
+.da b{display:block;font-family:var(--mono);font-size:9.5px;color:var(--blue);letter-spacing:.1em}
+.da span{
+  display:block;font-family:var(--serif);font-size:12.5px;line-height:1.4;
+  margin-top:3px;word-break:break-word;color:var(--ink2);
+}
+
+.credit{margin-top:11px;font-size:9px;line-height:1.7;color:var(--ink3)}
+.credit .ct{font-size:9px;color:var(--ink2);letter-spacing:.08em;margin-bottom:2px}
+.credit p{margin:0}
+
+/* 名录未收录标记 */
+.miss{
+  display:inline-block;font-size:8px;line-height:1.5;color:var(--ink3);
+  border:1px solid var(--line);border-radius:4px;padding:0 4px;
+  margin-top:4px;letter-spacing:.02em;
+}
+.hl .who .miss{margin-top:3px}
+.subitem .miss{margin-top:3px}
+
+/* ---------- 大标题 / 最爱鸟点 ---------- */
+.big-title{font-size:18px;line-height:1.75}
+.big-title em{
+  font-style:normal;font-family:var(--mono);font-size:46px;color:var(--green);
+  vertical-align:-6px;margin:0 5px;letter-spacing:-.02em;
+}
+.fav{
+  background:var(--green-l);border-radius:16px 6px 18px 7px;
+  padding:15px 18px;margin:12px 0 4px;transform:rotate(-.4deg);
+}
+.fav-name{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.32;word-break:break-word}
+.fav-meta{font-size:10.5px;color:var(--ink2);margin-top:5px}
+
+/* ---------- 语序化强度 ---------- */
+.effs{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin:auto 0;align-content:center}
+.eff{border-radius:13px 5px 14px 6px;padding:13px 14px;border:1px solid transparent}
+.eff:nth-child(3n+1){background:#faf6ec;border-color:#eee5d3}
+.eff:nth-child(3n+2){background:var(--green-l)}
+.eff:nth-child(3n){background:var(--orange-l)}
+.eff-label{font-size:9.5px;color:var(--ink3);letter-spacing:.14em}
+.eff-line{font-size:11.5px;color:var(--ink2);margin-top:5px;line-height:1.5}
+.eff-line b{font-family:var(--mono);font-size:25px;color:var(--ink);margin:0 2px;vertical-align:-3px;letter-spacing:-.02em}
+.eff-meta{font-size:9.5px;color:var(--ink3);margin-top:5px;line-height:1.45}
+
+/* ---------- 地图 ---------- */
+.mapwrap{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;margin:2px 0}
+.chinamap{width:100%;height:auto;max-height:290px}
+.mp-off{fill:#f2eee5;stroke:#e4ddcd;stroke-width:.55}
+.mp-on{fill:#8fb487;stroke:#fff;stroke-width:.85}
+
+/* ---------- 稀罕鸟 ---------- */
+.rare-tag{display:inline-block;font-family:var(--serif);border-radius:9px 3px 10px 4px}
+.rare-tag.lv1{font-size:12px;padding:3px 8px;background:var(--orange-l);color:#8a4b2a}
+.rare-tag.lv2{font-size:9.5px;padding:2px 6px;background:#f4f1e9;color:var(--ink2)}
+
+/* ---------- 新种云 ---------- */
+.cloud-wrap{display:flex;flex-wrap:wrap;gap:3px 8px;align-content:flex-start;margin-top:8px;flex:1;overflow:hidden}
+.cloud{font-family:var(--serif);color:var(--ink2);line-height:1.3}
+.cloud:nth-child(9n){color:var(--green)}
+.cloud:nth-child(13n){color:var(--orange)}
+/* 加新只有几种时改成一列清单：词云铺在 430×574 的纸上会剩一大片空白 */
+.newlist{list-style:none;padding:0;margin:10px 0 0;flex:1}
+.newlist li{display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:1px dotted var(--line);padding:9px 2px}
+.newlist .nm{font-family:var(--serif);font-size:15px;color:var(--ink)}
+.newlist .d{font-family:var(--mono);font-size:9.5px;color:var(--ink3)}
+.new-extra{font-family:var(--serif);font-size:11px;color:var(--ink3);padding-top:4px}
+
+/* 稀罕鸟分区 / 境外 / 大数字 */
+/* 名录命中很少时（只见过两三种国保鸟），flex:1 会把内容顶到纸面上半截、
+   页脚贴在最下面，中间空出一大片。让内容在可用高度里居中，短内容也是一张完整的卡片。 */
+.rare{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;margin-top:10px;min-height:0}
+.rare-sec{}
+.rare-h{font-size:9.5px;color:var(--ink3);letter-spacing:.14em;margin-bottom:6px}
+.rare-tags{display:flex;flex-wrap:wrap;gap:5px 5px}
+.abroad{
+  font-family:var(--serif);font-size:12.5px;color:var(--ink2);
+  text-align:center;padding:6px 0 0;border-top:1px dotted var(--line);margin-top:2px;
+}
+.num-big{
+  font-family:var(--mono);font-size:42px;line-height:1;color:var(--orange);
+  margin:2px 0 0;
+}
+.num-big small{font-size:13px;font-family:var(--sans);color:var(--ink2);margin-left:4px}
+
+/* 关键词：打散对齐 */
+.keys .key{margin:1px 0}
+
+/* 夸张问号 */
+.qmark{
+  font-size:27px;line-height:1;color:#d92b2b;font-weight:800;
+  vertical-align:-3px;margin-left:1px;
+  text-shadow:0 1px 0 rgba(255,255,255,.7);
+}
+
+/* 亚种标注与两列 */
+.sub-mark{font-family:var(--mono);font-size:9px;color:var(--blue);margin-left:3px}
+.subgrid.sub2{grid-template-columns:1fr 1fr;gap:10px 14px}
+.sub2 .subitem b{font-size:12.5px;line-height:1.35;overflow-wrap:anywhere}
+.sub2 .subitem span.d{display:inline;font-size:9px;margin-left:4px}
+
+/* 新种云防截断 */
+.cloud-wrap{padding-bottom:10px}
+
+/* 亚种：名字 + 括号同行 */
+.sub2 .sn{display:block;line-height:1.42}
+.sub2 .sn b{font-size:12px;font-weight:600}
+.sub2 .sn .sub-mark{font-size:9px;margin-left:2px}
+
+/* 尾页标题：与前几页不同，两行 */
+.end-title{display:block;line-height:1.25;margin-top:2px}
+.end-title::after{display:none}
+.end-title span{
+  display:block;font-family:var(--serif);font-size:14px;font-weight:400;
+  font-style:normal;color:var(--ink);margin-bottom:3px;
+}
+.end-title strong{
+  display:block;font-family:var(--serif);
+  font-size:26px;font-weight:600;font-style:normal;color:var(--ink);letter-spacing:.02em;
+}
+
+
+/* 亚种：单行紧凑 */
+.sub2 .subitem{display:block;line-height:1.5}
+.sub2 .subitem b{font-size:12px;font-weight:600;display:inline}
+.sub2 .subitem .sub-mark{font-size:9px;color:var(--blue);margin-left:2px}
+.sub2 .subitem span.d{display:inline;font-size:8.5px;color:var(--ink3);margin-left:5px}
+
+/* 封面：贴纸占据右上角，隐藏角落圆点避免与贴纸打架 */
+.sheet.cover::before,.sheet.cover::after{display:none}
+
+/* 封面：贴纸占据右上角，隐藏角落圆点避免与贴纸打架 */
+.sheet.cover::before,.sheet.cover::after{display:none}
+
+/* 窄屏：贴纸再小一档，防止压住左侧文字 */
+@media (max-width:400px){
+  .cover .eyebrow{font-size:18px;padding:5px 12px 8px 14px;top:12px}
+}
+
+/* ============================================================
+   v2 新增：每月次数、分级地图、主客场对比
+   ============================================================ */
+
+/* 每月观鸟次数：柱更矮更密，数字在上 */
+.chart.vchart{height:170px;margin-top:26px}
+.chart.vchart .bar b{font-size:10px}
+.chart.vchart .bar.peak i{background:var(--green)}
+.chart.vchart .bar i{background:#cfdcc7}
+
+/* 分级着色地图：fill 由渲染器按鸟种数分档写入，这里只管描边 */
+.chinamap path.mp{stroke:#fff;stroke-width:.8;vector-effect:non-scaling-stroke}
+.chinamap path.mp.zero{stroke:#e8e2d4;stroke-width:.55}
+
+/* 图例：色块 + 区间，紧凑横排 */
+.legend{display:flex;flex-wrap:wrap;gap:4px 9px;margin:8px 0 0;font-size:8.5px;color:var(--ink2)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:3px;vertical-align:-1px}
+.legend span{white-space:nowrap}
+.mapnote{font-size:8.5px;color:var(--ink3);margin-top:5px;line-height:1.5}
+
+/* 省份排行：地名 + 种数，单行 */
+.provlist{list-style:none;padding:0;margin:8px 0 0;font-size:10.5px;color:var(--ink2)}
+.provlist li{display:flex;justify-content:space-between;border-bottom:1px dotted var(--line);padding:3px 0}
+.provlist li b{font-family:var(--mono);font-weight:400;color:var(--ink)}
+/* 未列完的提示行：不参与两端对齐，也不画分隔线，避免被误读成一条排行 */
+.provlist li.more{justify-content:flex-start;border-bottom:0;padding-top:5px;
+  font-size:9.5px;color:var(--ink3)}
+
+/* 主客场对比：左右两栏，左绿右橙 */
+.basegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 0}
+.bside{border-radius:14px 4px 15px 5px;padding:11px 10px}
+.bside.home{background:var(--green-l)}
+.bside.away{background:var(--orange-l)}
+.bside .bt{font-size:9px;letter-spacing:.14em;color:var(--ink3);margin-bottom:5px}
+.bside .bn{font-family:var(--mono);font-size:26px;line-height:1;color:var(--ink)}
+.bside .bn small{font-size:9px;color:var(--ink2);margin-left:2px}
+.bside .bl{font-size:9px;color:var(--ink2);margin-top:6px;line-height:1.6}
+.basefoot{margin-top:10px}
+.basefoot .far{font-size:12px;font-family:var(--serif)}
+.basefoot .far b{font-family:var(--mono);font-size:17px;color:var(--orange);font-weight:400;margin:0 2px}
+
+/* 数据截止小注 */
+.cutoff{font-size:8.5px;color:var(--ink3);margin-top:6px}
+
+/* 主客场次数占比条 */
+.ratio{display:flex;height:9px;border-radius:5px;overflow:hidden;margin:16px 0 5px;background:var(--line)}
+.ratio i{display:block;height:100%}
+.ratio i.h{background:var(--green)}
+.ratio i.a{background:var(--orange)}
+.ratiokey{display:flex;justify-content:space-between;font-size:8.5px;color:var(--ink3)}
+.otherlist{list-style:none;padding:0;margin:12px 0 0;font-size:10.5px;color:var(--ink2)}
+.otherlist li{display:flex;justify-content:space-between;border-bottom:1px dotted var(--line);padding:3px 0}
+.otherlist li b{font-family:var(--mono);font-weight:400;color:var(--ink)}
+
+/* 强度块不足四块时改单列，避免右下角空出一个孤零零的格子 */
+.effs.one{grid-template-columns:1fr;gap:11px}
+.effs.one .eff{padding:13px 15px}
+
+/* 亚种：第二行放英文全名（含括号里的亚种名），只放中文会看着别扭 */
+.sub2 .subitem .sub-en{
+  display:block;font-family:var(--mono);font-size:7.8px;color:var(--blue);
+  line-height:1.35;margin-top:1px;letter-spacing:-.01em;
+}
+.sub2 .subitem{padding-bottom:2px}
+
+/* 亚种：第二行放 IOC 三名法，斜体等宽 */
+.sub2 .subitem .sub-lat{
+  display:block;font-family:var(--mono);font-size:8px;color:var(--blue);
+  font-style:italic;line-height:1.35;margin-top:1px;letter-spacing:0;
+}
+.sub2 .subitem .sub-mark{font-size:8.5px;color:var(--ink3);margin-left:3px}
+
+/* 世界地图：等距圆柱/墨卡托底图，宽高比约 1.92:1 */
+.chinamap.worldmap, .worldmap{width:100%;height:auto;max-height:212px}
+.worldmap path.mp{stroke:#fff;stroke-width:.5;vector-effect:non-scaling-stroke}
+.worldmap path.mp.zero{stroke:#e8e2d4}
+
+/* 世界地图容器：不参与 flex 撑高，避免地图与图例之间出现大片空白 */
+.mapwrap.worldwrap{flex:0 0 auto;margin:4px 0 0;align-items:center}
+
+/* 世界地图屏：内容上下居中，避免底部大片留白 */
+.sheet.world{justify-content:center;gap:6px}
+.sheet.world .provlist li span{color:var(--ink)}
+.sheet.world .provlist i.trips{font-style:normal;font-size:8.5px;color:var(--ink3);margin-left:6px}
+
+/* 地图做 bleed：贴着纸边，视觉上把世界铺满 */
+.sheet.world .worldwrap{width:112%;margin:6px 0 4px -6%}
+.sheet.world .worldmap{max-height:none}
+
+/* 洲别汇总 */
+.continent{display:flex;justify-content:space-between;align-items:baseline;
+  margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+  font-size:9px;color:var(--ink2)}
+.continent b{font-family:var(--mono);font-weight:400;font-size:9px;color:var(--ink3)}
+
+/* 封面上有昵称时，字数多就缩一档，避免顶出纸面 */
+.cover h1.long{font-size:30px}

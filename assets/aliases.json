@@ -1,0 +1,21 @@
+{
+  "note": "eBird/Clements 与《中国鸟类名录 v12.0》的命名差异补丁。只补查不到中文名的条目，不覆盖名录已有名称。key 用 eBird 英文名（不含亚种括号亦可）。",
+  "license": "中文名为通行译名，随名录使用；本表仅作匹配用。",
+  "aliases": {
+    "Little Swift": "小雨燕",
+    "Little Swift (House)": "小白腰雨燕",
+    "Black Swan": "黑天鹅",
+    "Eurasian Blue Tit": "蓝山雀",
+    "Armenian Gull": "亚美尼亚银鸥",
+    "Yellow-legged Gull": "黄腿银鸥",
+    "Mongolian Gull": "蒙古银鸥",
+    "Gray-crowned Goldfinch": "灰冠金翅雀",
+    "Little Heron": "小绿鹭",
+    "White-tailed Stonechat": "白尾石䳭",
+    "Northern Forktail": "中华燕尾",
+    "Siberian House Martin": "西伯利亚毛脚燕",
+    "Asian House Martin": "毛脚燕",
+    "Chinese Bush Warbler": "中华短翅莺",
+    "Baikal Bush Warbler": "北短翅莺"
+  }
+}

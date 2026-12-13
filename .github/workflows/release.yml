@@ -1,0 +1,64 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "要发布的 tag（例如 v2.2.0）"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 校验 tag 与代码版本一致
+        run: |
+          set -euo pipefail
+          VERSION=$(python -c "import sys; sys.path.insert(0,'scripts'); import _version; print(_version.__version__)")
+          TAG="${{ github.event.inputs.tag || github.ref_name }}"
+          echo "代码版本 ${VERSION}｜tag ${TAG}"
+          if [ "v${VERSION}" != "${TAG}" ]; then
+            echo "::error::tag（${TAG}）与 scripts/_version.py（v${VERSION}）不一致，先改版本号再打 tag"
+            exit 1
+          fi
+
+      - name: 全量校验
+        run: |
+          python tools/verify_release.py
+          python tools/verify_maps.py
+          python tools/check_links.py
+          python -m unittest discover -s tests
+
+      - name: 打包
+        run: python tools/make_release.py
+
+      - name: 生成发布说明（取 CHANGELOG 当前版本）
+        run: |
+          python - <<'PY' > notes.md
+          import re, pathlib
+          text = pathlib.Path("CHANGELOG.md").read_text(encoding="utf-8")
+          m = re.search(r"^##\s+(\d+\.\d+\.\d+).*?(?=^##\s|\Z)", text, re.S | re.M)
+          print(m.group(0).strip() if m else "见 CHANGELOG.md")
+          PY
+
+      - name: 创建 GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
+          name: ${{ github.event.inputs.tag || github.ref_name }}
+          body_path: notes.md
+          files: dist/*.zip
+          draft: false
+          prerelease: false

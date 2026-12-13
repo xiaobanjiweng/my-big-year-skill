@@ -1,0 +1,38 @@
+name: 数据与口径问题
+description: 鸟种中文名、保护级别、地图口径、亚种判定的错误
+title: "[data] "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这类问题最容易修，也最需要证据：请贴出**学名**与来源（IOC 版本、名录版本、公告文号）。
+        只有中文名、没有学名的，通常没法定位。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 鸟种中文名 / 英文名有误
+        - 保护级别有误
+        - 亚种判定有误（该算亚种 / 不该算）
+        - 中国地图边界或着色有误
+        - 世界地图国界/国家归属有误
+        - 其他
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体条目与依据
+      placeholder: |
+        学名：Pycnonotus sinensis
+        现在显示：白头鹎 / Light-vented Bulbul
+        应为：xxx
+        依据：IOC 15.2 / 中国鸟类名录 v12.0 第 N 页 / 2021 年第 3 号公告附件
+    validations:
+      required: true
+  - type: checkboxes
+    id: map
+    attributes:
+      label: 如果是地图问题
+      options:
+        - label: 我理解内置底图仅作示意、不具备审图号，不得作为版图依据
