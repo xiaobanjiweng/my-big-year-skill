@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# 运行产物：报告、summary、图集都不入库
+summary.json
+records.json
+my_big_year_*.html
+figures/
+dist/
+build/
+*.log
+
+# 用户数据：任何真实观鸟导出都不进仓库
+/examples/private/
+/private/
+*.xls
+*.xlsx
+!assets/*.json
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

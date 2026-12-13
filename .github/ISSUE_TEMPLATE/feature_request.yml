@@ -1,0 +1,39 @@
+name: 功能建议
+description: 新增一屏、改版式、支持新的表格格式
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提之前先看一眼 [references/questions.md](../blob/main/references/questions.md)：
+        如果这一屏依赖的数据字段根本不存在（比如「心愿单完成度」「稀有度」），报告里就不该有它。
+  - type: textarea
+    id: what
+    attributes:
+      label: 想加什么
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: 靠哪些字段算
+      description: 字段名、出现在哪种导出里、缺失时该退化成什么
+  - type: dropdown
+    id: screen
+    attributes:
+      label: 属于哪一类
+      options:
+        - 新增一屏
+        - 改现有屏的版式
+        - 支持新的表格格式 / 平台
+        - 口径与统计规则
+        - 工程 / 文档
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: 与硬规则的关系
+      description: 项目有几条不可违反的规则（见 SKILL.md），特别是：不生成鸟类图像、不显示经纬度、缺列不写进报告、口径不许混
+      options:
+        - label: 这个建议不违反上述硬规则
+          required: true

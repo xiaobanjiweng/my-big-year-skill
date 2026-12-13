@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题 / 怎么做年报
+    url: https://github.com/xiaobanjiweng/my-big-year-skill/blob/main/README.md
+    about: 先看 README 的「用法」与「口径」两节，多数问题在那里
+  - name: 数据格式对不上
+    url: https://github.com/xiaobanjiweng/my-big-year-skill/blob/main/references/data-formats.md
+    about: 四种导出的列名特征、缺列容错、时间区间解析，都在这一篇
+  - name: 底图与版图口径
+    url: https://github.com/xiaobanjiweng/my-big-year-skill/blob/main/NOTICE.md
+    about: 为什么底图没有审图号、为什么台湾在世界图上只有 5 像素

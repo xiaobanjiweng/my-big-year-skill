@@ -1,0 +1,27 @@
+# 统一换行：源码与文档在仓库内一律 LF，检出时按平台转换
+* text=auto eol=lf
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.css   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.csv   text eol=lf
+*.html  text eol=lf
+
+# 二进制
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.zip   binary
+
+# GitHub 语言统计：数据与样式不算「代码」
+assets/*.json   linguist-generated=true
+assets/*.css    linguist-detectable=false
+examples/*.csv  linguist-documentation=true
+screenshots/*   linguist-documentation=true
+
+# 发布包由工具生成，diff 折叠
+dist/*  -diff linguist-generated=true

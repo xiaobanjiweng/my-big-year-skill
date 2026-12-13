@@ -1,0 +1,145 @@
+﻿Submission ID,Common Name,Scientific Name,Taxonomic Order,Count,State/Province,Location,Latitude,Longitude,Date,Time,Protocol,Duration (Min),Distance Traveled (km),Number of Observers
+DEMO-2024-001,Common Moorhen,Gallinula chloropus,100,3,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,2.3,4
+DEMO-2024-001,Azure-winged Magpie,Cyanopica cyanus,100,X,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,5.5,4
+DEMO-2024-001,Brown Shrike,Lanius cristatus,100,1,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,6.4,4
+DEMO-2024-001,Great Cormorant,Phalacrocorax carbo,100,8,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,4.1,4
+DEMO-2024-001,Barn Swallow,Hirundo rustica,100,1,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,3.0,4
+DEMO-2024-001,Little Egret,Egretta garzetta,100,X,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,3.8,4
+DEMO-2024-001,Black Kite,Milvus migrans,100,5,CN-AH,环湖芦苇荡,31.8,117.2,2024-04-13,08:40,Traveling,210,3.8,4
+DEMO-2024-002,Daurian Redstart,Phoenicurus auroreus,100,3,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,4.7,3
+DEMO-2024-002,Great Tit,Parus major,100,8,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,5.4,3
+DEMO-2024-002,Eurasian Magpie,Pica pica,100,2,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,1.8,3
+DEMO-2024-002,Reed Parrotbill,Paradoxornis heudei,100,3,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,4.8,3
+DEMO-2024-002,Azure-winged Magpie,Cyanopica cyanus,100,12,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,5.6,3
+DEMO-2024-002,Little Grebe,Tachybaptus ruficollis,100,12,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,3.5,3
+DEMO-2024-002,Barn Swallow,Hirundo rustica,100,12,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,6.0,3
+DEMO-2024-002,Black Kite,Milvus migrans,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,6.0,3
+DEMO-2024-002,Black-crowned Night Heron,Nycticorax nycticorax,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2024-10-13,06:00,Traveling,210,2.4,3
+DEMO-2025-003,Little Grebe,Tachybaptus ruficollis,100,1,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,6.3,4
+DEMO-2025-003,Daurian Redstart,Phoenicurus auroreus,100,X,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,3.8,4
+DEMO-2025-003,Great Cormorant,Phalacrocorax carbo,100,5,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,6.3,4
+DEMO-2025-003,Spotted Dove,Spilopelia chinensis,100,1,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,1.1,4
+DEMO-2025-003,Great Tit,Parus major,100,2,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,3.7,4
+DEMO-2025-003,Eurasian Tree Sparrow,Passer montanus,100,12,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,3.4,4
+DEMO-2025-003,Common Moorhen,Gallinula chloropus,100,1,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,1.2,4
+DEMO-2025-003,Common Kestrel,Falco tinnunculus,100,X,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,3.7,4
+DEMO-2025-003,Yellow-bellied Tit,Pardaliparus venustulus,100,X,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,1.9,4
+DEMO-2025-003,Kentish Plover,Charadrius alexandrinus,100,3,CN-JX,南郊水杉林,27.6,115.9,2025-03-13,06:30,Traveling,90,2.7,4
+DEMO-2025-004,Grey Heron,Ardea cinerea,100,3,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,5.5,2
+DEMO-2025-004,Common Sandpiper,Actitis hypoleucos,100,X,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,3.2,2
+DEMO-2025-004,Kentish Plover,Charadrius alexandrinus,100,2,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,1.6,2
+DEMO-2025-004,Daurian Redstart,Phoenicurus auroreus,100,5,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,4.1,2
+DEMO-2025-004,Black-crowned Night Heron,Nycticorax nycticorax,100,X,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,1.9,2
+DEMO-2025-004,Mallard,Anas platyrhynchos,100,8,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,2.5,2
+DEMO-2025-004,Brown Shrike,Lanius cristatus,100,2,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,1.3,2
+DEMO-2025-004,Japanese White-eye,Zosterops japonicus,100,12,CN-GD,西山湖畔,23.4,113.4,2025-07-03,06:20,Traveling,135,1.3,2
+DEMO-2025-005,Mallard,Anas platyrhynchos,100,12,CN-ZJ,城北湿地公园,29.6,119.6,2025-11-13,06:40,Traveling,210,4.3,1
+DEMO-2025-005,Barn Swallow,Hirundo rustica,100,2,CN-ZJ,城北湿地公园,29.6,119.6,2025-11-13,06:40,Traveling,210,3.3,1
+DEMO-2025-005,Brown Shrike,Lanius cristatus,100,12,CN-ZJ,城北湿地公园,29.6,119.6,2025-11-13,06:40,Traveling,210,6.2,1
+DEMO-2025-005,Little Grebe,Tachybaptus ruficollis,100,X,CN-ZJ,城北湿地公园,29.6,119.6,2025-11-13,06:40,Traveling,210,4.8,1
+DEMO-2025-005,Eurasian Hoopoe,Upupa epops,100,12,CN-ZJ,城北湿地公园,29.6,119.6,2025-11-13,06:40,Traveling,210,2.8,1
+DEMO-2025-005,Common Kestrel,Falco tinnunculus,100,2,CN-ZJ,城北湿地公园,29.6,119.6,2025-11-13,06:40,Traveling,210,5.0,1
+DEMO-2026-006,Black Kite,Milvus migrans,100,8,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,4.2,2
+DEMO-2026-006,Barn Swallow,Hirundo rustica,100,3,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,5.3,2
+DEMO-2026-006,Brown Shrike,Lanius cristatus,100,8,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,2.3,2
+DEMO-2026-006,Eurasian Magpie,Pica pica,100,3,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,1.8,2
+DEMO-2026-006,Great Tit,Parus major,100,5,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,2.9,2
+DEMO-2026-006,Azure-winged Magpie,Cyanopica cyanus,100,X,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,1.3,2
+DEMO-2026-006,Spotted Dove,Spilopelia chinensis,100,12,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,6.2,2
+DEMO-2026-006,Little Ringed Plover,Charadrius dubius,100,2,CN-AH,环湖芦苇荡,31.8,117.2,2026-01-13,06:30,Traveling,150,3.0,2
+DEMO-2026-007,Yellow-bellied Tit,Pardaliparus venustulus,100,8,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,3.1,3
+DEMO-2026-007,Little Grebe,Tachybaptus ruficollis,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,5.7,3
+DEMO-2026-007,Common Kestrel,Falco tinnunculus,100,3,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,6.3,3
+DEMO-2026-007,Mallard,Anas platyrhynchos,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,2.7,3
+DEMO-2026-007,Common Kingfisher,Alcedo atthis,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,3.0,3
+DEMO-2026-007,Japanese White-eye,Zosterops japonicus,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,6.2,3
+DEMO-2026-007,Great Cormorant,Phalacrocorax carbo,100,12,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,2.0,3
+DEMO-2026-007,Black-crowned Night Heron,Nycticorax nycticorax,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,5.6,3
+DEMO-2026-007,Great Tit,Parus major,100,1,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,1.7,3
+DEMO-2026-007,Kentish Plover,Charadrius alexandrinus,100,12,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,4.4,3
+DEMO-2026-007,Eurasian Tree Sparrow,Passer montanus,100,3,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,5.6,3
+DEMO-2026-007,Spotted Dove,Spilopelia chinensis,100,2,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,5.4,3
+DEMO-2026-007,Brown Shrike,Lanius cristatus,100,8,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-02-13,05:40,Traveling,135,3.4,3
+DEMO-2026-008,Vinous-throated Parrotbill,Sinosuthora webbiana,100,12,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,3.4,2
+DEMO-2026-008,Little Grebe,Tachybaptus ruficollis,100,2,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,5.6,2
+DEMO-2026-008,Kentish Plover,Charadrius alexandrinus,100,5,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,6.3,2
+DEMO-2026-008,Oriental Magpie-Robin,Copsychus saularis,100,5,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,1.1,2
+DEMO-2026-008,Common Moorhen,Gallinula chloropus,100,2,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,3.3,2
+DEMO-2026-008,Japanese White-eye,Zosterops japonicus,100,X,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,2.5,2
+DEMO-2026-008,Common Kingfisher,Alcedo atthis,100,X,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,2.9,2
+DEMO-2026-008,Common Sandpiper,Actitis hypoleucos,100,8,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,1.1,2
+DEMO-2026-008,Little Egret,Egretta garzetta,100,5,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,1.4,2
+DEMO-2026-008,Spotted Dove,Spilopelia chinensis,100,1,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,6.3,2
+DEMO-2026-008,Common Kestrel,Falco tinnunculus,100,X,CN-JX,南郊水杉林,27.6,115.9,2026-03-13,08:10,Traveling,150,4.1,2
+DEMO-2026-009,Eurasian Tree Sparrow,Passer montanus,100,3,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,2.7,4
+DEMO-2026-009,Grey Heron,Ardea cinerea,100,2,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,1.7,4
+DEMO-2026-009,Black-crowned Night Heron,Nycticorax nycticorax,100,2,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,2.5,4
+DEMO-2026-009,Eurasian Magpie,Pica pica,100,5,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,5.0,4
+DEMO-2026-009,Japanese White-eye,Zosterops japonicus,100,5,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,3.7,4
+DEMO-2026-009,Eurasian Hoopoe,Upupa epops,100,1,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,4.5,4
+DEMO-2026-009,Azure-winged Magpie,Cyanopica cyanus,100,X,CN-GD,西山湖畔,23.4,113.4,2026-04-26,07:20,Traveling,150,3.8,4
+DEMO-2026-010,Yellow-bellied Tit,Pardaliparus venustulus,100,3,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,5.0,2
+DEMO-2026-010,Grey Heron,Ardea cinerea,100,12,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,5.3,2
+DEMO-2026-010,Daurian Redstart,Phoenicurus auroreus,100,X,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,1.9,2
+DEMO-2026-010,Reed Parrotbill,Paradoxornis heudei,100,8,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,6.0,2
+DEMO-2026-010,Kentish Plover,Charadrius alexandrinus,100,5,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,3.6,2
+DEMO-2026-010,Great Tit,Parus major,100,X,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,3.6,2
+DEMO-2026-010,Eurasian Hoopoe,Upupa epops,100,X,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,1.9,2
+DEMO-2026-010,Common Moorhen,Gallinula chloropus,100,1,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,5.6,2
+DEMO-2026-010,Spotted Dove,Spilopelia chinensis,100,X,CN-ZJ,城北湿地公园,29.6,119.6,2026-05-13,07:10,Traveling,210,1.9,2
+DEMO-2026-011,Common Sandpiper,Actitis hypoleucos,100,1,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,1.6,1
+DEMO-2026-011,Spotted Dove,Spilopelia chinensis,100,1,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,4.6,1
+DEMO-2026-011,Reed Parrotbill,Paradoxornis heudei,100,2,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,3.9,1
+DEMO-2026-011,Common Kingfisher,Alcedo atthis,100,3,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,4.1,1
+DEMO-2026-011,Mallard,Anas platyrhynchos,100,5,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,5.2,1
+DEMO-2026-011,Great Cormorant,Phalacrocorax carbo,100,2,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,1.2,1
+DEMO-2026-011,Little Ringed Plover,Charadrius dubius,100,X,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,3.1,1
+DEMO-2026-011,Eurasian Hoopoe,Upupa epops,100,5,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,1.7,1
+DEMO-2026-011,Black Kite,Milvus migrans,100,1,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,5.1,1
+DEMO-2026-011,Kentish Plover,Charadrius alexandrinus,100,5,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,2.7,1
+DEMO-2026-011,Light-vented Bulbul,Pycnonotus sinensis,100,X,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,2.3,1
+DEMO-2026-011,Daurian Redstart,Phoenicurus auroreus,100,3,CN-AH,环湖芦苇荡,31.8,117.2,2026-06-03,05:20,Traveling,90,3.4,1
+DEMO-2026-012,Common Kestrel,Falco tinnunculus,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,5.7,1
+DEMO-2026-012,Oriental Magpie-Robin,Copsychus saularis,100,12,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,4.1,1
+DEMO-2026-012,Kentish Plover,Charadrius alexandrinus,100,5,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,5.4,1
+DEMO-2026-012,Azure-winged Magpie,Cyanopica cyanus,100,3,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,2.1,1
+DEMO-2026-012,Eurasian Tree Sparrow,Passer montanus,100,1,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,2.4,1
+DEMO-2026-012,Yellow-bellied Tit,Pardaliparus venustulus,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,3.0,1
+DEMO-2026-012,Common Kingfisher,Alcedo atthis,100,5,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,1.3,1
+DEMO-2026-012,Brown Shrike,Lanius cristatus,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,1.0,1
+DEMO-2026-012,Eurasian Magpie,Pica pica,100,2,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,4.0,1
+DEMO-2026-012,Daurian Redstart,Phoenicurus auroreus,100,1,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,3.6,1
+DEMO-2026-012,Common Sandpiper,Actitis hypoleucos,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,3.4,1
+DEMO-2026-012,Great Tit,Parus major,100,X,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,3.8,1
+DEMO-2026-012,Mallard,Anas platyrhynchos,100,8,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-08-13,07:20,Traveling,75,1.1,1
+DEMO-2026-013,Common Kestrel,Falco tinnunculus,100,X,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,5.5,3
+DEMO-2026-013,Azure-winged Magpie,Cyanopica cyanus,100,3,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,3.8,3
+DEMO-2026-013,Daurian Redstart,Phoenicurus auroreus,100,X,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,1.6,3
+DEMO-2026-013,Little Egret,Egretta garzetta,100,5,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,6.3,3
+DEMO-2026-013,Kentish Plover,Charadrius alexandrinus,100,1,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,2.3,3
+DEMO-2026-013,Reed Parrotbill,Paradoxornis heudei,100,1,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,1.7,3
+DEMO-2026-013,Great Tit,Parus major,100,X,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,4.3,3
+DEMO-2026-013,Common Moorhen,Gallinula chloropus,100,8,CN-JX,南郊水杉林,27.6,115.9,2026-09-26,08:40,Traveling,75,1.5,3
+DEMO-2026-014,Yellow-bellied Tit,Pardaliparus venustulus,100,1,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,6.4,3
+DEMO-2026-014,Light-vented Bulbul,Pycnonotus sinensis,100,12,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,1.9,3
+DEMO-2026-014,Oriental Magpie-Robin,Copsychus saularis,100,X,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,4.5,3
+DEMO-2026-014,Grey Heron,Ardea cinerea,100,X,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,4.8,3
+DEMO-2026-014,Common Sandpiper,Actitis hypoleucos,100,3,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,1.2,3
+DEMO-2026-014,Vinous-throated Parrotbill,Sinosuthora webbiana,100,12,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,3.4,3
+DEMO-2026-014,Mallard,Anas platyrhynchos,100,8,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,5.1,3
+DEMO-2026-014,Daurian Redstart,Phoenicurus auroreus,100,12,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,5.4,3
+DEMO-2026-014,Reed Parrotbill,Paradoxornis heudei,100,2,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,1.1,3
+DEMO-2026-014,Black-crowned Night Heron,Nycticorax nycticorax,100,2,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,3.0,3
+DEMO-2026-014,Kentish Plover,Charadrius alexandrinus,100,X,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,4.4,3
+DEMO-2026-014,Little Grebe,Tachybaptus ruficollis,100,1,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,3.1,3
+DEMO-2026-014,Common Moorhen,Gallinula chloropus,100,1,CN-GD,西山湖畔,23.4,113.4,2026-10-13,08:40,Traveling,110,3.5,3
+DEMO-2026-015,Black-crowned Night Heron,Nycticorax nycticorax,100,8,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,1.5,1
+DEMO-2026-015,Little Egret,Egretta garzetta,100,1,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,1.7,1
+DEMO-2026-015,Common Moorhen,Gallinula chloropus,100,X,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,6.0,1
+DEMO-2026-015,Mallard,Anas platyrhynchos,100,1,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,3.3,1
+DEMO-2026-015,Eurasian Tree Sparrow,Passer montanus,100,1,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,5.1,1
+DEMO-2026-015,Barn Swallow,Hirundo rustica,100,3,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,3.3,1
+DEMO-2026-015,Light-vented Bulbul,Pycnonotus sinensis,100,1,CN-ZJ,城北湿地公园,29.6,119.6,2026-11-13,08:30,Traveling,180,2.4,1
+DEMO-2026-S01,White Wagtail (leucopsis),Motacilla alba leucopsis,100,1,CN-AH,环湖芦苇荡,31.8,117.2,2026-09-26,06:15,Traveling,100,2.0,1
+DEMO-2026-S02,Light-vented Bulbul (sinensis),Pycnonotus sinensis sinensis,100,1,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-10-13,06:15,Traveling,100,2.0,1
+DEMO-2026-S03,Black-throated x Red-throated Thrush (hybrid),Turdus atrogularis x ruficollis,100,1,CN-FJ,东岸滩涂保护区,26.1,118.1,2026-11-13,06:15,Traveling,100,2.0,1

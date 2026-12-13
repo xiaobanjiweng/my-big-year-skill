@@ -1,0 +1,60 @@
+name: Bug 报告
+description: 报告解析错误、渲染异常或数字对不上的问题
+title: "[bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 先说隐私
+
+        **请不要上传真实的观鸟记录文件。** 表格里有你的出勤时间、常去地点，甚至住址附近的小公园。
+        只需要给「表头一行」+「一两行脱敏后的数据」就够了，坐标和精确日期请改成假值。
+
+        如果问题与具体数字有关（比如鸟种数、出行次数），请说明口径：
+        用的是哪个平台导出、有没有传 `--year`、`meta.granularity` 是什么。
+  - type: dropdown
+    id: source
+    attributes:
+      label: 数据来源
+      options:
+        - 记录中心 · 报告记录导出
+        - 记录中心 · 定点记 / 随手记
+        - 记录中心 · 网页版鸟种清单
+        - eBird
+        - 自己整理的表
+  - type: textarea
+    id: command
+    attributes:
+      label: 跑的命令
+      description: 两条命令都贴出来（解析 + 渲染），以及完整输出
+      render: shell
+      placeholder: |
+        python3 scripts/birdreport.py "记录.csv" --year 2026 --out summary.json
+        python3 scripts/render.py summary.json --year 2026
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望什么，实际发生了什么
+    validations:
+      required: true
+  - type: textarea
+    id: header
+    attributes:
+      label: 表头（脱敏）
+      description: 只要第一行，或者 `birdreport.py` 打印的「表头行」那一段
+      render: text
+  - type: input
+    id: env
+    attributes:
+      label: 环境
+      description: 系统、Python 版本、是否装了 Chrome/Edge
+      placeholder: macOS 15 / Python 3.12.4 / Chrome 131
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 自查
+      options:
+        - label: 我确认没有上传真实记录文件或真实坐标
+          required: true
+        - label: 我跑过 `python3 -m unittest discover -s tests`，结果是 OK
